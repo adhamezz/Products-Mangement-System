@@ -1,0 +1,30 @@
+body {
+      font-family: "Exo", sans-serif;
+
+}
+.card0 {
+    background-color: #0E1011 ;
+}
+.container .form-floating .form-control:focus {
+    box-shadow: none ; 
+    border-color: #eee;
+}
+.container .form-floating textarea{
+  
+    min-height: 150px;
+    max-height: 300px;
+}
+.file:focus {
+     box-shadow: none ; 
+    border-color: #eee;
+}
+.image {
+    background-color: #EBEBEB;
+}
+
+.card-img {
+        background-color: #DDDDDD;
+    padding: 10px 0;
+  height: 200px;       /* اختار الارتفاع اللي يناسبك */
+  object-fit: contain;   /* يخلي الصورة تتظبط من غير ما تتمدد أو تتقطع بشكل غريب */
+}
